@@ -1578,6 +1578,7 @@ textarea.new_message_textarea {
     .enter_sends_minor {
         /* 12px at 14px/1em */
         font-size: 0.8571em;
+        color: var(--color-text-popover-menu-secondary);
 
         .popover-menu-hotkey-hint {
             /* 12px at 14px/1em */
